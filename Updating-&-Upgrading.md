@@ -49,7 +49,9 @@ After flashing, insert the SD card into the Raspberry Pi, boot up, and open a te
 
 On the Player Pi, copy and paste the following command into the terminal:
 
-cd ~ && curl -O https://raw.githubusercontent.com/ThatOneTechnicalGuy/ChapterDisplay/main/setup_player.sh && chmod +x setup_player.sh && sudo bash setup_player.sh
+    cd ~ && curl -O https://raw.githubusercontent.com/ThatOneTechnicalGuy/ChapterDisplay/main/setup_player.sh && chmod +x setup_player.sh && sudo bash setup_player.sh
+
+
 
 This will:
 
