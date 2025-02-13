@@ -1,7 +1,8 @@
 Hardware Setup
 Below are the GPIO pin assignments for both the Player Pi and LED Pi.
-![image](https://github.com/user-attachments/assets/4a21283a-b29f-4006-b0fd-14723cc92f82)
-![image](https://github.com/user-attachments/assets/cb69caf9-a055-4d0e-83ce-4be737876e2b)
+![image](https://github.com/user-attachments/assets/6c15bc03-e019-43ac-97da-043846c44543)
+![image](https://github.com/user-attachments/assets/43d69dcb-f277-45d6-b56e-13d365ca34f7)
+
 Each Raspberry Pi has specific components connected to it:
 
     Player Pi: Manages sensor inputs and sends signals to the LED Pi.
