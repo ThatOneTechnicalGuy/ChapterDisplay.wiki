@@ -6,8 +6,7 @@ This Chapter Display project by ECAT for 2025 is a Raspberry Pi-based multimedia
 The system consists of:
 
     Player Pi: Detects input signals from pressure sensors and plays corresponding videos.
-    LED Pi: Controls LED strips, changing colors based on signals from Player Pi.
-    Receiver Pi: Monitors signals and manages LED status.
+    LED Pi & Receiver Pi: Controls LED strips, changing colors based on signals from Player Pi. Monitors signals and manages LED status.
 
 Features
 
