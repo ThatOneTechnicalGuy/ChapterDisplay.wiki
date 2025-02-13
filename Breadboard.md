@@ -5,11 +5,11 @@ In this project, the breadboard is used exclusively for power and ground distrib
 ```LED's```
 &
 ```Sensors```
+
 All data lines are wired directly between GPIO pins on Player Pi, LED Pi, and sensors to maintain signal integrity and minimize interference.
 
 We use a large breadboard featuring multiple power (+) and ground (-) rails, allowing both LEDs and sensors to have dedicated 5V and ground lines.
 
-Breadboard Layout
 
 The breadboard is structured as follows:
 
