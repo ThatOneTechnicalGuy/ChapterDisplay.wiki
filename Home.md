@@ -7,6 +7,8 @@ The system consists of:
 
     Player Pi: Detects input signals from pressure sensors and plays corresponding videos.
     LED Pi & Receiver Pi: Controls LED strips, changing colors based on signals from Player Pi. Monitors signals and manages LED status.
+    Breadboard: Interconnection of LED's and sensors
+    Pressure Sensors: Reads pressure as on 1/0 reading for reactive triggering
 
 Features
 
