@@ -15,84 +15,89 @@ Wiring Instructions
     The NeoPixel LED strip should have its own dedicated 5V power source, especially if using long LED strips.
     Ensure all devices share a common ground (GND) for proper signal transmission.
 
+📌 Breadboard Usage:
+
+    The breadboard is used for power and ground distribution to both the sensors and LED strip.
+    The system has separate power and ground rails for each component:
+        Sensors:
+            5V (Pin 2) from Player Pi → Breadboard Power Rail (Top Red Line)
+            GND (Pin 6) from Player Pi → Breadboard Ground Rail (Top Blue Line)
+        LEDs:
+            5V (Pin 4) from LED Pi → Breadboard Power Rail (Bottom Red Line)
+            GND (Pin 14) from LED Pi → Breadboard Ground Rail (Bottom Blue Line)
+
+For more details, see the [Breadboard Page](https://github.com/ThatOneTechnicalGuy/ChapterDisplay/wiki/Breadboard).
 2. Connecting the Sensors (Player Pi Only)
 
     The pressure sensors are wired to the Player Pi GPIO pins.
     Each sensor has three wires:
-        Power (3.3V): Connects to the Pi’s 3.3V pin.
-        Signal (GPIO Input): Connected to specific GPIO pins on the Player Pi.
-        Ground (GND): Connected to any GND pin on the Player Pi.
+        Power (5V): Connected to the Player Pi’s Pin 2 via the Breadboard Power Rail.
+        Signal (GPIO Input): Directly connected to specific GPIO pins on the Player Pi.
+        Ground (GND): Connected to the Player Pi’s Pin 6 via the Breadboard Ground Rail.
 
+For the exact GPIO assignments, refer to the GPIO pin mapping above.
 3. Connecting the LED Strip (LED Pi Only)
 
-    The NeoPixel LED strip is controlled by the LED Pi, NOT the Player Pi.
+    The NeoPixel LED strip is controlled exclusively by the LED Pi.
     Connections:
-        Data Line (GPIO 18): Sends control signals.
-        Power (5V): Connects to a separate 5V power source.
-        Ground (GND): Must be connected to the Pi’s GND.
+        Data Line (GPIO 18, Pin 12): Sends LED control signals.
+        Power (5V, Pin 4 on LED Pi): Connected via the Breadboard Power Rail.
+        Ground (GND, Pin 14 on LED Pi): Connected via the Breadboard Ground Rail.
 
+For power rail assignments, refer to the [Breadboard Page](https://github.com/ThatOneTechnicalGuy/ChapterDisplay/wiki/Breadboard).
 4. Connecting Player Pi to LED Pi
 
     The Player Pi and LED Pi communicate using GPIO pins.
     The Player Pi sends a HIGH signal to the LED Pi whenever a video plays.
     These signals do not require external resistors, as the Raspberry Pi uses internal pull-down resistors.
+
 5. Testing the System
 
 Before running the full program, test the LED Pi first to ensure it can receive signals and control the LED strip properly. Then, test the Player Pi to confirm it sends signals correctly.
 5.1 Testing LED Pi Signal Reception & LED Control
 
-On the LED Pi, run the receiver.py script:
+On the LED Pi, run the receiver script:
 
 python3 receiver.py
 
-This script will:
-
-    Continuously listen for incoming signals from the Player Pi.
-    When a signal is received, the corresponding LED strip should turn GREEN for 5 seconds.
-    If no signal is received, all LEDs should remain RED or off.
+📌 This script will:
+✅ Continuously listen for incoming signals from the Player Pi.
+✅ When a signal is received, the corresponding LED strip should turn GREEN for 5 seconds.
+✅ If no signal is received, all LEDs should remain RED or off.
 
 Expected Behavior:
 
     The LEDs will stay RED by default.
     When the Player Pi sends a signal, the corresponding LED strip will turn GREEN for 5 seconds.
 
-If the LEDs do not react to signals, ensure:
+Troubleshooting if LEDs do not react:
 
-    The LED strip is wired correctly.
-    The LED Pi is powered and running.
-    The common ground between the Player Pi and LED Pi is properly connected.
+    Check wiring between LED Pi and LED strip.
+    Ensure the LED Pi is powered and running.
+    Verify that the common ground between Player Pi and LED Pi is properly connected.
 
 5.2 Testing Player Pi Signal Transmission
 
 Once the LED Pi is confirmed to be working, test the Player Pi’s ability to send signals.
 
-Run the send.py script on the Player Pi:
+Run the send script on the Player Pi:
 
 python3 send.py
 
-This script will:
-
-    Send HIGH signals to the LED Pi one by one.
-    Hold each signal for 2 seconds before turning it off.
-    If working correctly, the corresponding LED should turn GREEN for 2 seconds before turning off.
+📌 This script will:
+✅ Send HIGH signals to the LED Pi one by one.
+✅ Hold each signal for 2 seconds before turning it off.
+✅ If working correctly, the corresponding LED should turn GREEN for 2 seconds before turning off.
 
 Expected Behavior:
 
     Each time the script sends a signal, the LED Pi should receive it and update the LED strip accordingly.
-    You should physically see the LEDs turning GREEN and then back to RED after each signal.
+    You should see the LEDs turning GREEN and then back to RED after each signal.
 
-If no LEDs light up:
+Final Notes
 
-    Double-check the wiring between Player Pi and LED Pi.
-    Run:
+    All data lines run directly via GPIO pins, NOT through the breadboard.
+    The breadboard is exclusively used for power and ground distribution.
+    The sensors and LED strip have separate power and ground rails for stable operation.
 
-gpio readall
-
-to verify that the Player Pi is sending signals.
-Try manually toggling a GPIO pin:
-
-    gpio -g mode 17 out
-    gpio -g write 17 1
-
-    If the LED does not turn GREEN, there is likely a wiring issue.
-
+📌 For a detailed breakdown, visit the [Breadboard Usage Page](https://github.com/ThatOneTechnicalGuy/ChapterDisplay/wiki/Breadboard).
