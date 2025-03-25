@@ -3,7 +3,7 @@ Prerequisites
 Hardware
 
     Raspberry Pi (x2 or x3, depending on your setup)
-    Pressure sensors
+    Density sensors
     WS2812 (NeoPixel) LED strips
     HDMI display
     Power supply for Raspberry Pi
@@ -43,4 +43,4 @@ Clone Repository
         On Player Pi: python3 Player_PI.py
         On LED Pi: python3 LED_PI.py
         On Receiver Pi: python3 ReceiverPI2.py
-
+If problems with installation remember this is the cmd for the ws281x library: pip install rpi_ws281x --break-system-packages
