@@ -88,7 +88,27 @@ python3 send.py
 ✅ Hold each signal for 2 seconds before turning it off.
 ✅ If working correctly, the corresponding LED should turn GREEN for 2 seconds before turning off.
 
+🧪 Density Sensor Wiring
 
+The five density (pressure) sensors are wired to the Player Pi using the Normally Closed (NC) relay terminals to ensure fail-safe signaling. If a sensor is triggered or disconnected, the GPIO pin will detect the state change.
+
+    Power (VCC) is daisy-chained across all sensors and comes from Pin 2 (5V) on the Player Pi.
+
+    Ground (GND) is also shared and connected to Pin 6 (GND) on the Player Pi.
+
+🔗 Signal Wiring (GPIO)
+
+The signal lines from each relay (COM side) are connected to the following GPIO pins on the Player Pi:
+
+    Sensor 1 → GPIO 6 (Pin 31)
+
+    Sensor 2 → GPIO 13 (Pin 33)
+
+    Sensor 3 → GPIO 19 (Pin 35)
+
+    Sensor 4 → GPIO 26 (Pin 37)
+
+    Sensor 5 → GPIO 5 (Pin 29)
 
 
 Expected Behavior:
