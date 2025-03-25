@@ -1,4 +1,4 @@
-Overview
+Overview-This is a side avenue, the use of a breadboard is no longer included in the project.
 
 In this project, the breadboard is used exclusively for power and ground distribution to:
 
