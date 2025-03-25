@@ -88,6 +88,9 @@ python3 send.py
 ✅ Hold each signal for 2 seconds before turning it off.
 ✅ If working correctly, the corresponding LED should turn GREEN for 2 seconds before turning off.
 
+
+
+
 Expected Behavior:
 
     Each time the script sends a signal, the LED Pi should receive it and update the LED strip accordingly.
@@ -100,3 +103,4 @@ Final Notes
     The sensors and LED strip have separate power and ground rails for stable operation.
 
 📌 For a detailed breakdown, visit the [Breadboard Usage Page](https://github.com/ThatOneTechnicalGuy/ChapterDisplay/wiki/Breadboard).
+
