@@ -79,5 +79,5 @@ Final Debugging Checklist
 ✅ Run the receiver script (receiver.py) on LED Pi.
 ✅ Run the sensor test (sensor_test.py) to confirm sensors work.
 ✅ Ensure VLC is correctly playing video files.
-
+✅ Ensure Screen Resolution matches resolution of the Video Files
 If issues persist, retrace wiring connections and test each component individually before running the full system. 🚀
