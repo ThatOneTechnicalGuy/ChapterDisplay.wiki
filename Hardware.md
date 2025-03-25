@@ -1,7 +1,7 @@
 Hardware Setup
 Below are the GPIO pin assignments for both the Player Pi and LED Pi.
-![image](https://github.com/user-attachments/assets/6c15bc03-e019-43ac-97da-043846c44543)
-![image](https://github.com/user-attachments/assets/43d69dcb-f277-45d6-b56e-13d365ca34f7)
+![player_pi_gpio_mapping_updated](https://github.com/user-attachments/assets/1995c8d2-8954-455b-90b3-251153d0ca81)
+![led_pi_gpio_mapping_updated](https://github.com/user-attachments/assets/afefc600-91f1-4b28-88bc-9b940bfcd459)
 
 Each Raspberry Pi has specific components connected to it:
 
@@ -15,7 +15,7 @@ Wiring Instructions
     The NeoPixel LED strip should have its own dedicated 5V power source, especially if using long LED strips.
     Ensure all devices share a common ground (GND) for proper signal transmission.
 
-📌 Breadboard Usage:
+📌 Breadboard Usage-NOTE this is all legacy and no longer used in the project refer to only if using a breadboard:
 
     The breadboard is used for power and ground distribution to both the sensors and LED strip.
     The system has separate power and ground rails for each component:
@@ -63,7 +63,6 @@ python3 receiver.py
 📌 This script will:
 ✅ Continuously listen for incoming signals from the Player Pi.
 ✅ When a signal is received, the corresponding LED strip should turn GREEN for 5 seconds.
-✅ If no signal is received, all LEDs should remain RED or off.
 
 Expected Behavior:
 
