@@ -6,6 +6,7 @@ The project took 3rd place (bronze medal) at the 2025 SkillsUSA Pennsylvania Sta
 
 We ran into several minor issues during the competition that the team had to troubleshoot on the spot. In my opinion, we were underprepared on the backup/contingency side — we could have been better set up to handle problems as they came up. That said, the project worked as intended, and given the time constraints and the number of contributors we lost as the process went on, I consider it a success.
 
+# Images
 ---
 
 <img width="1200" height="1093" alt="Podium" src="https://github.com/user-attachments/assets/1c2ae363-e982-464f-b58d-498127b75aeb" />
